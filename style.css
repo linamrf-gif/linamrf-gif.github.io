@@ -262,3 +262,4 @@ html:not(.js) .ring{clip-path:none}
 @media(min-width:900px){.beyond{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
 
 .huge{padding-bottom:.18em!important}
+.gsub{color:var(--mute);font-size:17px;line-height:1.45;margin:-8px 0 20px;max-width:40ch}
